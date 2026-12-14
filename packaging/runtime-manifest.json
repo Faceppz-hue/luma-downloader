@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "application": "Luma Downloader",
+  "version": "1.0.0",
+  "runtimes": {
+    "yt-dlp.exe": {
+      "version": "2026.11.23",
+      "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c",
+      "source": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23"
+    },
+    "ffmpeg.exe": {
+      "version": "2026-07-02-git-95a888b9ca-essentials_build-www.gyan.dev",
+      "sha256": "c99c2bd005c8388f89bcb4ec8f481e9fcecee6316fa24647c03ebef46f1ee049",
+      "source": "https://www.gyan.dev/ffmpeg/builds/"
+    },
+    "ffprobe.exe": {
+      "version": "2026-07-02-git-95a888b9ca-essentials_build-www.gyan.dev",
+      "sha256": "ce2422ce65d1d65b580749123b5cb0599d3156c05a4df148de795e380ba110e8",
+      "source": "https://www.gyan.dev/ffmpeg/builds/"
+    },
+    "node.exe": {
+      "version": "24.18.0",
+      "sha256": "9a4eb5f1c29c6a2e93852ead46b999e284a6a5ca8bab4d4e241d587d025a52de",
+      "source": "https://nodejs.org/dist/v24.18.0/"
+    }
+  }
+}
