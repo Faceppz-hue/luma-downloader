@@ -1,0 +1,32 @@
+# Runtime and personal data
+/data/
+/temp/
+/backups/
+cookies.txt
+cookies*.txt
+*.cookies
+last-error.txt
+startup-error.txt
+
+# Build output and downloaded dependencies
+/Luma.exe
+/bin/
+/obj/
+/dist/
+/tools/*.exe
+/tools/runtime-manifest.json
+/Setup.exe
+/installer-output/
+
+# Local development
+.vs/
+*.user
+*.suo
+*.log
+*.pdb
+
+# Never commit browser exports or credentials
+.env
+.env.*
+*.pem
+*.key
